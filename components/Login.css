@@ -1,0 +1,91 @@
+  
+  .container {
+    width: 200vh;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    /* Two equal parts */
+    height: 90vh;
+    border-radius: 10px;
+    overflow: hidden;
+    /* Ensures rounded corners are applied */
+  
+  }
+  
+  .card {
+    /* background-color: rgb(241, 244, 244); */
+    background-color: rgb(230, 237, 237);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding: 20px;
+    justify-content: start;
+    align-items: flex-end;
+    padding-top: 100px;
+  }
+  
+  .name {
+    font-Weight: "bold";
+    color: rgb(85, 85, 146);
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .formDesign {
+    width: 94%;
+    padding: 7px;
+    margin-top: 5px;
+    border: 2px solid #473d6f;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  .formDesign2 {
+    width: 94%;
+    padding: 7px;
+    margin-top: 15px;
+    border: 2px solid #473d6f;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: rgb(141, 113, 175);
+  
+  }
+  
+  .checkboxContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+  
+    gap: 6px;
+    /* Adds space between checkbox and label */
+  }
+  
+  .checkboxContainer input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .joinNow {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 4px;
+  }
+  .joinColor{
+    color: rgb(76, 76, 132);
+  
+  }
+  
+  .secondGrid {
+    background-color: rgb(230, 237, 237);
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .loginPageImage {
+    border-radius: 10px;
+    height: 90vh;
+    width: 90vh;
+    object-fit: cover;
+  }
